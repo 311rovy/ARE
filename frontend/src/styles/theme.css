@@ -1,0 +1,75 @@
+:root {
+  --pb-blue: #0078d4;
+  --pb-green: #00a86b;
+  --pb-bg: #ffffff;
+  --pb-text: #1a1a1a;
+  --pb-border: #e2e2e2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--pb-bg);
+  color: var(--pb-text);
+}
+
+.pb-container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.pb-nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--pb-border);
+}
+
+.pb-nav a {
+  color: var(--pb-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.pb-nav a.active {
+  color: var(--pb-blue);
+}
+
+.pb-button {
+  background: var(--pb-blue);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pb-button:hover {
+  opacity: 0.9;
+}
+
+.pb-status-complete {
+  color: var(--pb-green);
+  font-weight: 600;
+}
+
+.pb-input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--pb-border);
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.pb-card {
+  border: 1px solid var(--pb-border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
